@@ -1,0 +1,20 @@
+{
+  "artifact_hash_scheme": "tree-v2-executable",
+  "artifact_sha256": "41e5c9da3ce2eccfe5966e47be57d5e03b9f19e7eaf6304e3f27e3fa3b19838c",
+  "bench": "msa",
+  "provenance": {
+    "backend": "codex",
+    "cli_version": "codex-cli 0.178.0",
+    "context": "none",
+    "development_id": "20261219T071006046912_msa_codex_agent",
+    "development_returncode": 0,
+    "development_status": "ok",
+    "harness_sha256": "530f04ccd597cb20c800c65719c9d8c52bc8d61b61fc0b42ee540a97cbe88566",
+    "mode": "agent",
+    "model": "gpt-6.3-astra",
+    "prompt_sha256": "6e2fa5830b9312418da6cf8414884a6d3819a41dd71c3f13d24acb35d0ed1f7a",
+    "reasoning_effort": "max"
+  },
+  "schema_version": 1,
+  "software": "RillWeave"
+}
